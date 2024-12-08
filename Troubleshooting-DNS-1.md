@@ -18,7 +18,7 @@ Afin de vérifier si les connectivités réseau vers internet fonctionne, j'ai e
 **Logs du resolver**
 - Grâce à la commande `named -g`, il est possible de directement voir de quelle type il s'agit au ping. Dans notre cas, il s'agit d'un `allow-query-cache dit not match` pour les logs du resolver.  
 
-![image](https://github.com/user-attachments/assets/f8209c06-e625-4b79-afcb-de8857342293)
+![image](https://github.com/user-attachments/assets/71a31b00-33f5-4f01-a7c4-6c71d247e29c)
 
 ## Description du problème
 
