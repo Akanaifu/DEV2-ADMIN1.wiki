@@ -2,7 +2,7 @@
 
 ## Identification du problème
 
-Afin de vérifier si les connectivités réseau vers internet fonctionne, j'ai exécuté les pings vers internet, google et woodytoys. Les pings `1.1.1.1` et `www.google.com` ont correctement fonctionné mais pour `www.woodytoys.lab` et `mail.woodytoys.lab`, l'erreur `Name or service not known` a été affichée. Ces différents pings permettent de comprendre que l'accès internet la résolution DNS externe fonctionnent correctement mais qu'il y a une erreur pour le DNS interne.  
+Afin de vérifier si les connectivités réseau fonctionnent, j'ai exécuté les pings vers internet, google et woodytoys. Les pings `1.1.1.1` et `www.google.com` ont correctement fonctionné mais pour `www.woodytoys.lab` et `mail.woodytoys.lab`, l'erreur `Name or service not known` a été affichée. Ces différents pings permettent de comprendre que l'accès internet la résolution DNS externe fonctionnent correctement mais qu'il y a une erreur pour le DNS interne.  
 
 ![image](https://github.com/user-attachments/assets/78c69871-2b60-4efd-8758-1c2e0d0213bf)
 
