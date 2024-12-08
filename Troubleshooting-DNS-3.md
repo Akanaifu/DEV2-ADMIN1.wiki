@@ -17,6 +17,9 @@ En effectuant une capture wireshark entre le resolver et le switch, des erreurs 
 
 Ces erreurs proviendraient d'une mauvaise configuration des zones de woodytoys.lab ou qu'il n'est pas accessible par le serveur.
 
+![image](https://github.com/user-attachments/assets/692a244f-d14c-4ae6-a875-14a89e6cf8a3)
+
+
 **Logs  du resolver**
 Dans les logs du resolver, grâce au `named -g`, il y a un soucis de ping: **_network unreachable resolving_**
 
