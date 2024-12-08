@@ -23,7 +23,7 @@ Ces erreurs proviendraient d'une mauvaise configuration des zones de woodytoys.l
 **Logs  du resolver**
 Dans les logs du resolver, grâce au `named -g`, il y a un soucis de ping: **_network unreachable resolving_**
 
-![image](https://github.com/user-attachments/assets/93a35da8-3bd2-4fcd-8151-e4667b03c551)
+![image](https://github.com/user-attachments/assets/708c3df2-9c49-4c10-b296-ba4e67cc4040)
 
 ## Description du problème
 
