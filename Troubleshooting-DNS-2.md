@@ -27,6 +27,8 @@ Grâce à la commande named -g, il est possible de directement voir de quelle ty
 - **_Timed out resolving_** 
 Cette erreur concerne `www.woodytoys.lab` `mail.woodytoys.lab`. Elle indique que le résolveur n'obtient pas de réponse du serveur SOA (_192.168.0.3_) dans le délai imparti.
 
+![image](https://github.com/user-attachments/assets/9985f927-9132-4043-9ef6-5c9d0b75d5d0)
+
 - **_Network unreachable_**
 Sûrement à cause d'un problème de connectivité réseau IPv6, le résolveur DNS ne parvient pas à atteindre les serveurs DNS publics.
 
