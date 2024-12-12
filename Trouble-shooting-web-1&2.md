@@ -55,14 +55,31 @@ En réexécutant `links http://blog-woodytoys-lab`, la page concernant blog s'af
 # Situation n°2
 
 ## Identification du problème
+En exécutant la commande `links http://www-woodytoys-lab`, une erreur 404 est affichée, indiquant que la page qu'on veut ouvrir n'existe pas. En utilisant la commande links pour `http://www-woodytoys-lab/index.html` et `http://blog-woodytoys-lab`, nos deux pages s'affichent correctement.
+![image](https://github.com/user-attachments/assets/c96b87b5-56a1-4a4e-8029-37c112b146a3)
+![image](https://github.com/user-attachments/assets/ba16a166-de1a-446e-87e4-b2cb4743096c)
+![image](https://github.com/user-attachments/assets/befe8de6-a3bb-4f77-98ca-c265427e256b)
 
 ## Collecte des symptômes
 
-### Connections internet
+Dans le poste de www, nous avons exécuté les commandes `netstat -nltu` et `apache2ctl -S` pour vérifier s'il s'agissait d'un problème de port. Aucune des deux commandes n'a affiché d'informations inhabituelles. 
 
-### Wireshark
+![image](https://github.com/user-attachments/assets/93cac08f-d141-46aa-b1ab-200004c784d9)
+![image](https://github.com/user-attachments/assets/8cdc9f45-1d88-4562-8162-16e94c2866c4)
 
-## Description du problème
+
+## Description du problème 
+Vu que `netstat -nltu` et `apache2ctl -S` ne renvoient pas d'erreur et qu'on a une erreur 404. Nous pouvons en déduire que la page définie par défaut à l'exécution de `links http://www-woodytoys-lab` est incorrect. En ouvrant le fichier `etc/apache2/sites-available/www-woodytoys-lab.conf`, nous voyons que le DirectoryIndex est incorrect. Il redirige le site vers la page home.html. Vu que ce fichier n'existe pas dans `var/www/html/www`, l'erreur 404 sera affichée.
+![image](https://github.com/user-attachments/assets/8851f00a-d7a6-428b-9010-0e4a6b10a0ad)
+![image](https://github.com/user-attachments/assets/990c8601-e269-4c11-a548-97cc3b398773)
 
 
 ## Proposition de solution
+Afin de résoudre cette erreur 404, il faut changer `home.html` en `index.html`. 
+
+![image](https://github.com/user-attachments/assets/52e63207-3262-4e94-815d-833834b4227f)
+
+
+Après un `apache2ctl restart`, nous réexécutons `links http://www-woodytoys-lab`. Maintenant, la page web index.html s'affiche correctement.
+ 
+![image](https://github.com/user-attachments/assets/456c11ce-41cf-4530-910a-b3f070a69b3a)
