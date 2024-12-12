@@ -19,7 +19,7 @@ Un autre problème trouvé grâce à cette capture est la tentative résolution 
 
 
 
-![image](https://github.com/user-attachments/assets/692a244f-d14c-4ae6-a875-14a89e6cf8a3)
+![image](https://github.com/user-attachments/assets/23f55ab2-5536-4d35-b1f2-32edefb69439)
 
 
 **Logs  du resolver**
