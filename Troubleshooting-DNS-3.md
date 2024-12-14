@@ -13,7 +13,7 @@ Afin de vérifier si les connectivités réseau fonctionnent, j'ai exécuté les
 
 **Wireshark**
 
-En effectuant une capture wireshark entre le resolveur et le switch, les réponses des requêtes DNS des adresses IP `192.168.0.11` et `192.168.0.2` reviennent avec l'erreur : _No such name_. Ces erreurs concernent les requêtes IPv4 (A) et IPv6(AAAA). Les adresses IP essayent donc de résoudre les noms `mail.woodytoys.lab` et `www.woodytoys.lab` sans y arriver. Cela indique que le serveur DNS ne connaît pas les zones pour `woodytoys.lab`.
+En effectuant une capture wireshark entre le resolveur et le switch, les réponses des requêtes DNS des adresses IP `192.168.0.11` et `192.168.0.2` reviennent avec l'erreur : _No such name_. Normalement, le resolver communique avec le SOA sauf que dans la trace, l'adresse IP de ce dernier n'apparait pas, d'où l'erreur _No such name_. Ces erreurs concernent les requêtes IPv4 (A) et IPv6(AAAA). Les adresses IP essayent donc de résoudre les noms `mail.woodytoys.lab` et `www.woodytoys.lab` sans y arriver. Cela indique que le serveur DNS ne connaît pas les zones pour `woodytoys.lab`.
 
 Un autre problème trouvé grâce à cette capture est la tentative résolution des enregistrements pour mail.woodytoys.lab ratée. Le serveur DNS cherche des informations en amont mais ne trouve rien. Cela indique une absence de configuration des zones.
 
