@@ -1,12 +1,14 @@
 ### [Vidéo explicative](https://youtu.be/XEFqhNZICUs)
 # Animaux 
-Chaque animal possede exactement 1 tete et 1 corps (composition). Il peut avoir plusieurs membres. Les membres appartiennent à un seul animal. Habitat :
+Chaque animal possede exactement 1 tete et 1 corps (composition). Il peut avoir plusieurs membres. Les membres appartiennent à un seul animal. 
+ 
+Habitat:
+Chaque animal habite exactement dans 1 habitat. Un habitat peut être partagé par au moins 1 animal. 
 
-Chaque animal peut avoir 1 habitat. Un habitat peut être partagé par 0 à n animaux (agrégation). Héritage :
-
+Héritage:
 Les especes (comme Lapin, Mouton) sont des sous-classes de la classe mere Animal.
 
-![image](https://github.com/user-attachments/assets/2a9e631e-22d4-4c1e-b2ff-403f16b0c98b)
+![image](https://github.com/user-attachments/assets/8ba8b4de-881b-4e32-8844-e96eee636da5)
 
 # Personne
 Class classe:
@@ -17,7 +19,7 @@ Chaque Classe possede un professeur et entre 1 et 30 eleves. Ces elements sont g
 
 Les Coordonnees (adresse et telephone) sont uniques à chaque personne et ne peuvent pas exister independamment d’elle. Cette relation est une composition entre Personne et Coordonnees.
 
-![image](https://github.com/user-attachments/assets/ccbc65e1-460d-4d2c-bd8a-64395d16da3f)
+![image](https://github.com/user-attachments/assets/765b91c4-a7e5-421b-bdba-17e6288401c9)
 
 # Email
 La classe Email représente un message composé d’un titre et d’un texte, tous deux optionnels. Elle contient également les informations obligatoires de l'expéditeur et du destinataire.
